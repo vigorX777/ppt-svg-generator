@@ -370,7 +370,7 @@ SVG 生成完成后，询问用户是否需要导出为 PDF 或 PPTX 格式。
 
 **PDF 导出**:
 ```bash
-python scripts/export_pdf.py ./ppt-output/
+node scripts/export_pdf.js ./ppt-output/
 ```
 
 **PPTX 导出**:

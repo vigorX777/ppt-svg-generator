@@ -32,6 +32,12 @@
 
 ## 🚀 快速开始
 
+### 在线试用（免本地配置）
+
+不想先配置 OpenCode 或安装导出依赖，可以直接在浏览器中[上传 Markdown 在线生成 PPT SVG 页面](https://socialistic.ai/zh/skill/ppt-svg-generator-fbba03?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink)（无需本地配置与 API Key，上传文稿即可生成并查看 SVG 页面）。
+
+[![在线试用 PPT SVG 生成器](https://socialistic.ai/api/embed/ppt-svg-generator-fbba03?lang=zh)](https://socialistic.ai/zh/skill/ppt-svg-generator-fbba03?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=badge)
+
 ### 前置要求
 
 - 安装 [OpenCode](https://github.com/opencode-ai/opencode)
@@ -432,7 +438,7 @@ oh-my-opencode 从以下路径加载用户 Skills：
 | `~/.claude/skills/` | Claude Code 兼容（用户级） |
 | `.claude/skills/` | Claude Code 兼容（项目级） |
 
-> ⚠️ 注意是 `skill`（单数），不是 `skills`（复数）！
+> ⚠️ 注意是 `skill`（单数），不是 `skills`（复数）！另外，`/ppt-quick` 等 `/ppt-*` 为 OpenCode 斜杠命令格式；在 Claude Code 中加载本 Skill 后，可直接使用自然语言触发（如「帮我把 `@report.md` 快速转成 PPT，用品牌蓝风格」）。
 
 ### SKILL.md 的 `allowed-tools` 格式
 
